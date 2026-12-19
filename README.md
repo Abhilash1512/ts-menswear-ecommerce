@@ -91,6 +91,32 @@ flowchart TD
     E --> H[Customer and Admin Notifications]
 ```
 
+## 📸 Project Screenshots
+
+### 🛍️ Customer Homepage
+
+![Homepage](screenshots/homepage.png)
+
+### 👕 Product Listing
+
+![Products](screenshots/products.png)
+
+### 📊 Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### 📦 Order Management
+
+![Orders](screenshots/orders.png)
+
+### 💬 WhatsApp Automation
+
+<img src="screenshots/whatsapp-bot.png" width="350"/>
+
+### 📱 Responsive Mobile Interface
+
+<img src="screenshots/mobile-view.png" width="300"/>
+
 ## ⚙️ Getting Started
 
 ### Prerequisites
