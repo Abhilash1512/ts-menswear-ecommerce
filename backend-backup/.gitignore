@@ -1,0 +1,7 @@
+firebase-service-account.json
+node_modules/
+.env
+*.data.json
+*.session.json
+sessions/
+private-orders/

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+firebase-service-account.json
+serviceAccountKey.json
+*service-account*.json
+*.pem
+*.key
+
+# WhatsApp sessions
+*.data.json
+*.session.json
+sessions/
+session/
+_sessions/
+.open-wa/
+.wwebjs_auth/
+.wwebjs_cache/
+tokens/
+
+# Private customer data
+private-orders/
+
+# Build and cache files
+dist/
+build/
+.next/
+.cache/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db

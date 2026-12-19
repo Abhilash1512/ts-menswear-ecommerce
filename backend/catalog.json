@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Oxford Button-Down, Stone",
+    "price": 1999
+  },
+  {
+    "id": 2,
+    "name": "Linen Camp Shirt, Olive",
+    "price": 2499
+  },
+  {
+    "id": 3,
+    "name": "Poplin Dress Shirt, White",
+    "price": 1799
+  },
+  {
+    "id": 4,
+    "name": "Heavyweight Tee, Off-White",
+    "price": 899
+  },
+  {
+    "id": 5,
+    "name": "Pocket Tee, Charcoal",
+    "price": 799
+  },
+  {
+    "id": 6,
+    "name": "Longline Tee, Black",
+    "price": 999
+  },
+  {
+    "id": 7,
+    "name": "Pleated Wool Trousers, Navy",
+    "price": 3499
+  },
+  {
+    "id": 8,
+    "name": "Straight Chinos, Sand",
+    "price": 2799
+  },
+  {
+    "id": 9,
+    "name": "Raw Denim Jeans, Indigo",
+    "price": 3299
+  },
+  {
+    "id": 10,
+    "name": "Waxed Field Jacket, Olive",
+    "price": 7499
+  },
+  {
+    "id": 11,
+    "name": "Wool Overcoat, Charcoal",
+    "price": 9999
+  },
+  {
+    "id": 12,
+    "name": "Suede Trucker Jacket, Tan",
+    "price": 8499
+  },
+  {
+    "id": 13,
+    "name": "Leather Derby Shoes, Brown",
+    "price": 5999
+  },
+  {
+    "id": 14,
+    "name": "Minimal Court Sneakers, White",
+    "price": 3999
+  },
+  {
+    "id": 15,
+    "name": "Suede Chelsea Boots, Sand",
+    "price": 6499
+  },
+  {
+    "id": 16,
+    "name": "Leather Belt, Black",
+    "price": 1299
+  },
+  {
+    "id": 17,
+    "name": "Merino Scarf, Grey Marl",
+    "price": 1499
+  },
+  {
+    "id": 18,
+    "name": "Steel Field Watch, 38mm",
+    "price": 3999
+  },
+  {
+    "id": 19,
+    "name": "Mandarin Collar Shirt, Navy",
+    "price": 2299
+  },
+  {
+    "id": 20,
+    "name": "Striped Oxford Shirt, Blue",
+    "price": 2199
+  },
+  {
+    "id": 21,
+    "name": "Chambray Shirt, Light Blue",
+    "price": 1899
+  },
+  {
+    "id": 22,
+    "name": "Henley Tee, Sand",
+    "price": 1099
+  },
+  {
+    "id": 23,
+    "name": "Crew Neck Tee, Navy",
+    "price": 849
+  },
+  {
+    "id": 24,
+    "name": "Striped Tee, Navy & White",
+    "price": 949
+  },
+  {
+    "id": 25,
+    "name": "Cargo Trousers, Olive",
+    "price": 2999
+  },
+  {
+    "id": 26,
+    "name": "Tailored Trousers, Charcoal",
+    "price": 3799
+  },
+  {
+    "id": 27,
+    "name": "Linen Trousers, Stone",
+    "price": 2699
+  },
+  {
+    "id": 28,
+    "name": "Bomber Jacket, Black",
+    "price": 5999
+  },
+  {
+    "id": 29,
+    "name": "Quilted Liner Jacket, Navy",
+    "price": 6999
+  },
+  {
+    "id": 30,
+    "name": "Denim Jacket, Indigo",
+    "price": 4999
+  },
+  {
+    "id": 31,
+    "name": "Leather Loafers, Tan",
+    "price": 4999
+  },
+  {
+    "id": 32,
+    "name": "Canvas Sneakers, Off-White",
+    "price": 2499
+  },
+  {
+    "id": 33,
+    "name": "Suede Derby Shoes, Dark Brown",
+    "price": 5499
+  },
+  {
+    "id": 34,
+    "name": "Leather Wallet, Brown",
+    "price": 1799
+  },
+  {
+    "id": 35,
+    "name": "Wool Cap, Charcoal",
+    "price": 899
+  },
+  {
+    "id": 36,
+    "name": "Leather Strap Watch, Brown",
+    "price": 4499
+  }
+]

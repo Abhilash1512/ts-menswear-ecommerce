@@ -1,0 +1,4 @@
+/api/products https://tension-composition-larry-kingdom.trycloudflare.com/api/products 200!
+/api/auth/google https://tension-composition-larry-kingdom.trycloudflare.com/api/auth/google 200!
+/api/auth/me https://tension-composition-larry-kingdom.trycloudflare.com/api/auth/me 200!
+/api/auth/logout https://tension-composition-larry-kingdom.trycloudflare.com/api/auth/logout 200!
